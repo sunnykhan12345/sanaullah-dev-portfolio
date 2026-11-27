@@ -102,13 +102,13 @@ export default function ContactFooter() {
             <a href="https://github.com/sunnykhan12345" target="_blank" rel="noopener noreferrer">
               GitHub ↗
             </a>
-            <a href="https://linkedin.com/in/sanaullahdev" target="_blank" rel="noopener noreferrer">
-              LinkedIn ↗
-            </a>
-            <a href="https://sanaullah-portfolio-7k15.vercel.app" target="_blank" rel="noopener noreferrer">
-              Live Site ↗
-            </a>
-            <a href="#top">Back to Top ↑</a>
+              <a href="https://www.linkedin.com/in/sanaullah-dev/" target="_blank" rel="noopener noreferrer">
+                LinkedIn ↗
+              </a>
+              <a href="https://sanaullah-portfolio-7k15.vercel.app" target="_blank" rel="noopener noreferrer">
+                Live Site ↗
+              </a>
+              <a href="#top">Back to Top ↑</a>
           </div>
         </div>
       </div>
