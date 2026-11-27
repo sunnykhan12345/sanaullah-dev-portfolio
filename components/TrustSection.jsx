@@ -1,36 +1,36 @@
 export default function TrustSection() {
   const avatars = [
     {
-      src: 'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/300f41b1-3de5-4153-afde-06e15e753ad0.webp',
-      alt: 'Team collaborator 1',
+      src: '/assets/projects/dar-website.png',
+      alt: 'DAR SaaS UI component',
     },
     {
-      src: 'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/bfff4cdf-4fda-4491-ada6-62f3b6236492.webp',
-      alt: 'Team collaborator 2',
+      src: '/assets/projects/tele.png',
+      alt: 'Tele Prospecting CRM UI',
     },
     {
-      src: 'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/943b121e-fe72-479f-93ae-aa8cd1650f69.webp',
-      alt: 'Team collaborator 3',
+      src: '/assets/projects/via-dom.png',
+      alt: 'Vi’à Dom UI component',
     },
     {
-      src: 'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/c673306f-2b81-4c3d-a7d2-3df61d481abb.webp',
-      alt: 'Team collaborator 4',
+      src: '/assets/projects/mustafafurniture.png',
+      alt: 'Mustapha Furniture UI',
     },
     {
-      src: 'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/2e4fcf11-d0fc-4f31-8f7a-dfe751777141.webp',
-      alt: 'Team collaborator 5',
+      src: '/assets/projects/jobify.png',
+      alt: 'Jobifyy UI component',
     },
     {
-      src: 'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/ab458fcd-4c2c-426f-8213-21cc3c7274be.webp',
-      alt: 'Team collaborator 6',
+      src: '/assets/projects/marvellex.png',
+      alt: 'Marvellex UI component',
     },
     {
-      src: 'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/c1fcd833-5ac9-41e9-9352-fead7e64fa24.webp',
-      alt: 'Team collaborator 7',
+      src: '/assets/projects/house_of_axion.png',
+      alt: 'Haus of Axion UI',
     },
     {
-      src: 'https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/4c2b3307-e555-4633-949c-efd3b7e09d82.webp',
-      alt: 'Team collaborator 8',
+      src: '/assets/projects/talent_tube.png',
+      alt: 'Talent Tube UI component',
     },
   ];
 
@@ -135,8 +135,8 @@ export default function TrustSection() {
 
           <div className="trust-card portrait-card">
             <img
-              src="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/addecc7d-666f-4342-8290-ed7f7cbbffd6.webp"
-              alt="Side profile portrait"
+              src="/images/coding-setup.jpg"
+              alt="Monochrome developer coding workstation"
             />
           </div>
         </div>

@@ -288,7 +288,7 @@ export const allProjects = [
     title: "Travel & Umrah Booking Website",
     categoryLabel: "TRAVEL & BOOKING PORTAL",
     categories: ["Landing Page", "Booking"],
-    image: "/assets/projects/binham.png",
+    image: "/assets/projects/umrah.png",
     alt: "Travel & Umrah Booking Website",
     description: "A travel and Umrah booking landing page with flight search UI, trip type selection, query form, callback CTA, and travel-focused hero section.",
     stack: ["Next.js", "Tailwind", "Responsive Design"],

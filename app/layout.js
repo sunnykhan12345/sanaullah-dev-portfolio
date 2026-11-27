@@ -16,11 +16,10 @@ export const metadata = {
   authors: [{ name: 'Sana Ullah' }],
   icons: {
     icon: [
-      { url: '/favicon.ico?v=5' },
-      { url: '/favicon.png?v=5', type: 'image/png' },
+      { url: '/favicon.svg', type: 'image/svg+xml' },
     ],
-    shortcut: '/favicon.ico?v=5',
-    apple: '/favicon.png?v=5',
+    shortcut: '/favicon.svg',
+    apple: '/favicon.svg',
   },
 };
 
