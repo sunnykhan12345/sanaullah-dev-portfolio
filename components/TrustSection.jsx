@@ -9,7 +9,7 @@ export default function TrustSection() {
       alt: 'Tele Prospecting CRM UI',
     },
     {
-      src: '/assets/projects/via-dom.png',
+      src: '/assets/projects/via-dom-hero.jpeg',
       alt: 'Vi’à Dom UI component',
     },
     {

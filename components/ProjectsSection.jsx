@@ -2,17 +2,52 @@
 
 import { useState } from 'react';
 import { allProjects, projectFilters } from '../data/portfolioData';
+import LiveSitePreview from './LiveSitePreview';
+
+const IFRAME_ENABLED_IDS = new Set([
+  'reve-projects',
+  'via-dom',
+  'healthcare-clean',
+  'talent-tube',
+  'haus-of-axion',
+  'jobifyy',
+  'marvellex',
+  'pak-dev',
+  'mustapha-furniture',
+  'hicham-furniture',
+  'palais-des-fleurs',
+  'formakampus',
+  'charger-hub',
+  'hk-labo',
+  'request-to-the-com',
+  'dar-expert-energie',
+  'smart-library',
+  'gennevilliers-website',
+  'decosoultane',
+  'business-saas-landing',
+  'dar-website-landing',
+  'kashio',
+  'zayterra-ventures',
+  'standard-model-school',
+]);
 
 export default function ProjectsSection() {
   const [activeFilter, setActiveFilter] = useState('All');
 
 const PROJECT_LANGUAGES = {
+  'reve-projects': 'EN / FR · i18n',
   'via-dom': 'FR · i18n',
   'mustapha-furniture': 'AR / FR · i18n',
   'hicham-furniture': 'FR · i18n',
   'palais-des-fleurs': 'FR · i18n',
   formakampus: 'FR · i18n',
   jobifyy: 'EN / AR · i18n',
+  'charger-hub': 'FR · i18n',
+  'hk-labo': 'FR · i18n',
+  'request-to-the-com': 'FR · i18n',
+  'dar-expert-energie': 'FR · i18n',
+  'gennevilliers-website': 'FR · i18n',
+  decosoultane: 'FR · i18n',
 };
 
   const filteredProjects =
@@ -53,17 +88,36 @@ const PROJECT_LANGUAGES = {
             const num = String(index + 1).padStart(2, '0');
             const langBadge = PROJECT_LANGUAGES[project.id] || 'EN';
 
+            const useIframe = IFRAME_ENABLED_IDS.has(project.id) && isLive;
+
             return (
               <article className="project-card" key={project.id}>
                 <div>
-                  <div className="project-thumb">
-                    <img src={project.image} alt={project.alt || project.title} />
+                  <div className="project-preview-header">
+                    <span className="project-preview-meta">
+                      {useIframe ? 'Interactive · Scroll inside ↕' : 'Full preview'}
+                    </span>
                     <span
                       className={`project-status ${isLive ? 'project-status--live' : 'project-status--private'
                         }`}
                     >
-                      ● {isLive ? 'Live' : 'Private'}
+                      <span className="project-status-dot" aria-hidden="true" />
+                      {isLive ? 'Live' : 'Private'}
                     </span>
+                  </div>
+                  <div
+                    className={`project-thumb${useIframe ? ' project-thumb--live' : ''}`}
+                  >
+                    {useIframe ? (
+                      <LiveSitePreview
+                        url={previewUrl}
+                        title={project.title}
+                        fallbackImage={project.image}
+                        fallbackAlt={project.alt || project.title}
+                      />
+                    ) : (
+                      <img src={project.image} alt={project.alt || project.title} />
+                    )}
                   </div>
                   <div className="project-top">
                     <span>
