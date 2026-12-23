@@ -417,7 +417,7 @@ export const allProjects = [
     title: "La Com à la Demande – Digital Marketing & Creative Agency",
     categoryLabel: "CREATIVE AGENCY WEBSITE",
     categories: ["Live Demos", "Landing Page"],
-    image: null,
+    image: "/assets/projects/demandeala.png",
     alt: "La Com à la Demande agency website live preview",
     description: "A French digital marketing and creative agency website featuring service offers, client inquiry workflows, and responsive conversion-focused landing sections.",
     stack: ["Next.js", "React.js", "Tailwind CSS", "Email Integration"],

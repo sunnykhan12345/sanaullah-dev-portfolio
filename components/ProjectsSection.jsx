@@ -19,7 +19,6 @@ const IFRAME_ENABLED_IDS = new Set([
   'formakampus',
   'charger-hub',
   'hk-labo',
-  'request-to-the-com',
   'dar-expert-energie',
   'smart-library',
   'gennevilliers-website',
