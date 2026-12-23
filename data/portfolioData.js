@@ -422,8 +422,8 @@ export const allProjects = [
     description: "A French digital marketing and creative agency website featuring service offers, client inquiry workflows, and responsive conversion-focused landing sections.",
     stack: ["Next.js", "React.js", "Tailwind CSS", "Email Integration"],
     status: "Live Project",
-    liveUrl: "https://request-to-the-com.vercel.app/",
-    caseStudyUrl: "https://request-to-the-com.vercel.app/",
+    liveUrl: "https://demandeala.com/",
+    caseStudyUrl: "https://demandeala.com/",
     githubUrl: null,
   },
   // 19. DAR Expert Energie
