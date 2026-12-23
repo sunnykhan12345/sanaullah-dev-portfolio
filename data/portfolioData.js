@@ -166,6 +166,21 @@ export const allProjects = [
     caseStudyUrl: "https://via-dom.fr/",
     githubUrl: null,
   },
+  // 3. PDF AI Assistant (Full-Stack RAG)
+  {
+    id: "pdf-ai-assistant",
+    title: "PDF AI Assistant – Full-Stack RAG Platform",
+    categoryLabel: "AI · RAG & VECTOR SEARCH",
+    categories: ["Live Demos", "AI", "SaaS"],
+    image: "/assets/projects/pdf-ai-assistant.png",
+    alt: "PDF AI Assistant full-stack RAG chat with source citations preview",
+    description: "A full-stack Retrieval-Augmented Generation (RAG) web app to upload PDFs and ask questions with grounded answers, conversation history, anti-hallucination guardrails, and exact page citations backed by cosine similarity scores. Uses LangChain.js, Google Gemini 3,072-dim embeddings, ChromaDB (local Docker) with a serverless cosine fallback on Vercel, and Groq LLM.",
+    stack: ["Next.js", "Node.js", "Express.js", "LangChain.js", "Gemini Embeddings", "ChromaDB", "Groq LLM"],
+    status: "Live Project",
+    liveUrl: "https://pdf-ai-assistant-five.vercel.app/",
+    caseStudyUrl: "https://github.com/sunnykhan12345/pdf-ai-assistant",
+    githubUrl: "https://github.com/sunnykhan12345/pdf-ai-assistant",
+  },
   // 3. Dubai Business Experience
   {
     id: "dubai-biz",
